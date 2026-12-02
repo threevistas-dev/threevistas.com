@@ -1117,7 +1117,9 @@
       }
 
       .tv-pillars-grid>*,
-      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"]>* {
+      .tv-pillars-grid>*:last-child:nth-child(odd),
+      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"]>*,
+      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"]>*:last-child:nth-child(odd) {
         grid-column: auto !important;
       }
 
@@ -1150,7 +1152,8 @@
         gap: 10px !important;
       }
 
-      .tv-root [aria-label="Services"][role="tablist"]>button {
+      .tv-root [aria-label="Services"][role="tablist"]>button,
+      .tv-root [aria-label="Services"][role="tablist"]>button:last-child:nth-child(odd) {
         width: 100% !important;
         grid-column: auto !important;
       }
@@ -1186,6 +1189,11 @@
         gap: 12px !important;
       }
 
+      #services [style*="grid-template-columns: repeat(3"]>*,
+      #services [style*="grid-template-columns: repeat(3"]>*:last-child:nth-child(odd) {
+        grid-column: auto !important;
+      }
+
       /* Section 8: Industries cards - 1 column on mobile */
       .tv-industries-grid,
       #industries [style*="grid-template-columns"] {
@@ -1194,7 +1202,9 @@
       }
 
       .tv-industries-grid>*,
-      #industries [style*="grid-template-columns"]>* {
+      .tv-industries-grid>*:last-child:nth-child(odd),
+      #industries [style*="grid-template-columns"]>*,
+      #industries [style*="grid-template-columns"]>*:last-child:nth-child(odd) {
         grid-column: auto !important;
       }
 
@@ -1605,6 +1615,34 @@
 
       .tv-sched-cal-grid {
         gap: 2px !important;
+      }
+    }
+
+    @media (max-width:991px) {
+      .tv-root footer > div:last-child,
+      .tv-footer-bottom {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        gap: 14px !important;
+        width: 100% !important;
+      }
+
+      .tv-root footer > div:last-child > span,
+      .tv-footer-bottom > span {
+        display: block;
+        width: 100% !important;
+        text-align: center !important;
+      }
+
+      .tv-root footer > div:last-child > div,
+      .tv-footer-bottom > div {
+        width: 100% !important;
+        justify-content: center !important;
+        align-items: center !important;
+        flex-wrap: wrap !important;
+        gap: 10px 20px !important;
       }
     }
 
@@ -2446,7 +2484,9 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
       }
 
       .tv-pillars-grid > *,
-      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"] > * {
+      .tv-pillars-grid > *:last-child:nth-child(odd),
+      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"] > *,
+      .tv-root [style*="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"] > *:last-child:nth-child(odd) {
         grid-column: auto !important;
       }
 
@@ -2479,7 +2519,8 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
         gap: 10px !important;
       }
 
-      .tv-root [aria-label="Services"][role="tablist"] > button {
+      .tv-root [aria-label="Services"][role="tablist"] > button,
+      .tv-root [aria-label="Services"][role="tablist"] > button:last-child:nth-child(odd) {
         width: 100% !important;
         grid-column: auto !important;
       }
@@ -2515,6 +2556,11 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
         gap: 12px !important;
       }
 
+      #services [style*="grid-template-columns: repeat(3"] > *,
+      #services [style*="grid-template-columns: repeat(3"] > *:last-child:nth-child(odd) {
+        grid-column: auto !important;
+      }
+
       /* Section 8: Industries cards - 1 column on mobile */
       .tv-industries-grid,
       #industries [style*="grid-template-columns"] {
@@ -2523,7 +2569,9 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
       }
 
       .tv-industries-grid > *,
-      #industries [style*="grid-template-columns"] > * {
+      .tv-industries-grid > *:last-child:nth-child(odd),
+      #industries [style*="grid-template-columns"] > *,
+      #industries [style*="grid-template-columns"] > *:last-child:nth-child(odd) {
         grid-column: auto !important;
       }
 
@@ -2934,6 +2982,34 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 
       .tv-sched-cal-grid {
         gap: 2px !important;
+      }
+    }
+
+    @media (max-width:991px) {
+      .tv-root footer > div:last-child,
+      .tv-footer-bottom {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        gap: 14px !important;
+        width: 100% !important;
+      }
+
+      .tv-root footer > div:last-child > span,
+      .tv-footer-bottom > span {
+        display: block;
+        width: 100% !important;
+        text-align: center !important;
+      }
+
+      .tv-root footer > div:last-child > div,
+      .tv-footer-bottom > div {
+        width: 100% !important;
+        justify-content: center !important;
+        align-items: center !important;
+        flex-wrap: wrap !important;
+        gap: 10px 20px !important;
       }
     }
     /* tv-mobile:end */
