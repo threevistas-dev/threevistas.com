@@ -1121,6 +1121,18 @@ function getInitialBookingDate() {
   };
 }
 
+function toEasternDate(year, month, day, h, m) {
+  const guess = Date.UTC(year, month, day, h, m);
+  const parts = {};
+  new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York',
+    year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  }).formatToParts(guess).forEach(p => { if (p.type !== 'literal') parts[p.type] = +p.value; });
+  const seen = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute);
+  return new Date(guess + (guess - seen));
+}
+
 class Component extends DCLogic {
 constructor(props) {
 super(props);
@@ -1292,6 +1304,8 @@ return;
 const formattedConfirmed = summary + ', ' + year;
 this.setState({ step: 'submitting', error: '' });
 
+const startDt = toEasternDate(year, month, this.state.day, st.h, st.m);
+const endDt = new Date(startDt.getTime() + 30 * 60000);
 const webhook = window.TV_GOOGLE_MEET_WEBHOOK || '';
 const payload = {
 name: name,
@@ -1305,8 +1319,8 @@ year: year,
 month: month + 1,
 day: this.state.day,
 timeZone: 'America/New_York',
-startIso: new Date(Date.UTC(year, month, this.state.day, st.h + 4, st.m)).toISOString(),
-endIso: new Date(Date.UTC(year, month, this.state.day, st.h + 4, st.m + 30)).toISOString()
+startIso: startDt.toISOString(),
+endIso: endDt.toISOString()
 };
 
 if (webhook) {
