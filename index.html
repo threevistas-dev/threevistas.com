@@ -446,10 +446,17 @@
         gap: 4px !important;
       }
 
+      .tv-root nav>a:first-child {
+        width: 186px !important;
+        flex-shrink: 0 !important;
+        transform: scale(0.75);
+        transform-origin: left center;
+      }
+
       .tv-root nav>div:first-of-type a,
       .tv-root nav>div:first-of-type button {
-        padding: 8px 10px !important;
-        font-size: 13.5px !important;
+        padding: 6px 6px !important;
+        font-size: 13px !important;
       }
 
       .tv-root nav>div:last-of-type {
@@ -457,13 +464,13 @@
       }
 
       .tv-root nav>div:last-of-type>a {
-        padding: 8px 10px !important;
-        font-size: 13.5px !important;
+        padding: 6px 8px !important;
+        font-size: 13px !important;
       }
 
       .tv-root nav>div:last-of-type>button {
-        padding: 10px 14px !important;
-        font-size: 13.5px !important;
+        padding: 9px 14px !important;
+        font-size: 13px !important;
       }
 
       /* Hero Section layout & typography for 1024px iPad landscape / small laptops */
@@ -697,6 +704,10 @@
        All grid sections collapse to 1 column for clean presentation
        ---------------------------------------------------- */
     @media (max-width:991px) {
+      .tv-root nav>a:first-child {
+        width: auto !important;
+        transform: none
+      }
 
       /* Mobile hamburger nav */
       .tv-root nav {
@@ -1619,6 +1630,10 @@
     }
 
     @media (max-width:991px) {
+      .tv-root nav>a:first-child {
+        width: auto !important;
+        transform: none
+      }
       .tv-root footer > div:last-child,
       .tv-footer-bottom {
         flex-direction: column !important;
@@ -1816,10 +1831,17 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
         gap: 4px !important;
       }
 
+      .tv-root nav > a:first-child {
+        width: 186px !important;
+        flex-shrink: 0 !important;
+        transform: scale(0.75);
+        transform-origin: left center;
+      }
+
       .tv-root nav > div:first-of-type a,
       .tv-root nav > div:first-of-type button {
-        padding: 8px 10px !important;
-        font-size: 13.5px !important;
+        padding: 6px 6px !important;
+        font-size: 13px !important;
       }
 
       .tv-root nav > div:last-of-type {
@@ -1827,13 +1849,13 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
       }
 
       .tv-root nav > div:last-of-type > a {
-        padding: 8px 10px !important;
-        font-size: 13.5px !important;
+        padding: 6px 8px !important;
+        font-size: 13px !important;
       }
 
       .tv-root nav > div:last-of-type > button {
-        padding: 10px 14px !important;
-        font-size: 13.5px !important;
+        padding: 9px 14px !important;
+        font-size: 13px !important;
       }
 
       /* Hero Section layout & typography for 1024px iPad landscape / small laptops */
@@ -2066,6 +2088,10 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
        All grid sections collapse to 1 column for clean presentation
        ---------------------------------------------------- */
     @media (max-width:991px) {
+      .tv-root nav>a:first-child {
+        width: auto !important;
+        transform: none
+      }
       /* Mobile hamburger nav */
       .tv-root nav {
         height: 68px !important;
@@ -2987,6 +3013,10 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
     }
 
     @media (max-width:991px) {
+      .tv-root nav>a:first-child {
+        width: auto !important;
+        transform: none
+      }
       .tv-root footer > div:last-child,
       .tv-footer-bottom {
         flex-direction: column !important;
@@ -3034,12 +3064,12 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 <div style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 500">
 <button type="button" onClick="{{toggleMenu}}" onMouseEnter="{{openMenu}}" aria-expanded="{{menu}}" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px; border: 0; border-radius: 999px; background: {{menuBg}}; color: var(--tF2F3F4, #F2F3F4); font-size: 15px; font-weight: 500; cursor: pointer">Services<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="var(--tF2F3F4, #F2F3F4)" stroke-width="1.6"></path></svg></button>
 <button type="button" onClick="{{toggleMenu}}" onMouseEnter="{{openMenu}}" aria-expanded="{{menu}}" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px; border: 0; border-radius: 999px; background: {{menuBg}}; color: var(--tF2F3F4, #F2F3F4); font-size: 15px; font-weight: 500; cursor: pointer">Industries<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="var(--tF2F3F4, #F2F3F4)" stroke-width="1.6"></path></svg></button>
-<a href="work.html" style="padding: 12px 14px">Work</a>
-<a href="about.html" style="padding: 12px 14px">Why Three Vistas</a>
-<a href="insite-today.html" style="padding: 12px 14px">Insights</a>
+<a href="work.html" style="padding: 10px 8px">Work</a>
+<a href="about.html" style="padding: 10px 8px">Why Three Vistas</a>
+<a href="insite-today.html" style="padding: 10px 8px">Insights</a>
 </div>
 <div style="display: flex; gap: 12px; align-items: center">
-<a href="#audit" style="font-size: 15px; font-weight: 500; padding: 12px 16px">Free AI audit</a>
+<a href="#audit" style="font-size: 15px; font-weight: 500; padding: 10px 10px">Free AI audit</a>
 <button type="button" onClick="{{openBook}}" style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 600; padding: 13px 22px; border: 0; border-radius: 999px; background: {{accent}}; color: #0E0F10; cursor: pointer"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="12" rx="2" stroke="#0E0F10" stroke-width="1.6"></rect><path d="M1.5 6.5 H14.5 M5 1 V4 M11 1 V4" stroke="#0E0F10" stroke-width="1.6"></path></svg>Book a strategy call</button>
 </div>
 
