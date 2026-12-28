@@ -175,10 +175,11 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 .tv-root section,.tv-root footer{padding-left:32px !important;padding-right:32px !important}
 .tv-root nav{padding-left:20px !important;padding-right:20px !important}
 .tv-root nav > div:first-of-type,.tv-root nav > div:first-of-type > div{gap:4px !important}
-.tv-root nav > div:first-of-type a,.tv-root nav > div:first-of-type button{padding:8px 10px !important;font-size:13.5px !important}
+.tv-root nav > a:first-child{width:186px !important;flex-shrink:0 !important;transform:scale(0.75);transform-origin:left center}
+.tv-root nav > div:first-of-type a,.tv-root nav > div:first-of-type button{padding:6px 6px !important;font-size:13px !important}
 .tv-root nav > div:last-of-type{gap:8px !important}
-.tv-root nav > div:last-of-type a{padding:8px 10px !important;font-size:13.5px !important}
-.tv-root nav > div:last-of-type button,.tv-root nav > div:last-of-type a[style*="border-radius: 999px"]{padding:10px 16px !important;font-size:13.5px !important}
+.tv-root nav > div:last-of-type a{padding:6px 8px !important;font-size:13px !important}
+.tv-root nav > div:last-of-type button,.tv-root nav > div:last-of-type a[style*="border-radius: 999px"]{padding:9px 14px !important;font-size:13px !important}
 .tv-root [style*="grid-template-columns: minmax"]:not([style*="grid-template-rows"]){grid-template-columns:minmax(0,1fr) !important}
 .tv-root [style*="grid-template-columns: repeat(3"]:not([style*="grid-template-rows"]),.tv-root [style*="grid-template-columns: repeat(4"],.tv-root [style*="grid-template-columns: repeat(5"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
 .tv-root [style*="grid-template-columns: 220px"],.tv-root [style*="grid-template-columns: 260px"]{grid-template-columns:minmax(0,1fr) !important}
@@ -186,6 +187,7 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 .tv-root [style*="position: sticky"]{position:static !important}
 }
 @media (max-width:991px){
+.tv-root nav > a:first-child{width:auto !important;transform:none}
 .tv-root nav{height:68px !important;position:relative;padding-left:20px !important;padding-right:20px !important}
 .tv-root nav > div{display:none !important}
 .tv-mnav{display:block;position:static}
@@ -271,7 +273,8 @@ svg[style*="inset: 28px"]{display:none}
 .tv-root [style*="left: 24px; bottom: 24px; z-index: 65"]{left:12px !important;right:12px !important;bottom:78px !important;width:auto !important}
 .tv-root [style*="position: fixed; inset: 0; z-index: 50"]{padding:40px 20px 120px !important}
 }
-@media (max-width:991px){.tv-root footer > div:last-child,.tv-footer-bottom{flex-direction:column !important;align-items:center !important;justify-content:center !important;text-align:center !important;gap:14px !important;width:100% !important}.tv-root footer > div:last-child > span,.tv-footer-bottom > span{display:block;width:100% !important;text-align:center !important}.tv-root footer > div:last-child > div,.tv-footer-bottom > div{width:100% !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:10px 20px !important}}
+@media (max-width:991px){
+.tv-root nav > a:first-child{width:auto !important;transform:none}.tv-root footer > div:last-child,.tv-footer-bottom{flex-direction:column !important;align-items:center !important;justify-content:center !important;text-align:center !important;gap:14px !important;width:100% !important}.tv-root footer > div:last-child > span,.tv-footer-bottom > span{display:block;width:100% !important;text-align:center !important}.tv-root footer > div:last-child > div,.tv-footer-bottom > div{width:100% !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:10px 20px !important}}
 /* tv-mobile:end */
 
 .tv-dd{position:relative}
@@ -313,7 +316,7 @@ body{margin:0}
 
 </a>
 <div style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 500">
-<div class="tv-dd tv-mega"><div style="display: flex; gap: 8px; align-items: center"><a href="index.html#services" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px">Services<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a><a href="index.html#industries" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px">Industries<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a></div>
+<div class="tv-dd tv-mega"><div style="display: flex; gap: 8px; align-items: center"><a href="index.html#services" style="display: flex; gap: 8px; align-items: center; padding: 10px 8px">Services<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a><a href="index.html#industries" style="display: flex; gap: 8px; align-items: center; padding: 10px 8px">Industries<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a></div>
 <div class="tv-dd-panel"><div style="background: var(--t16181A, #16181A); border-bottom: 1px solid var(--t2A2C2F, #2A2C2F); padding: 40px 64px 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.1fr); gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: var(--t80868D, #80868D); padding-bottom: 8px">SERVICES</span>
@@ -348,12 +351,12 @@ body{margin:0}
 </div>
 </div></div>
 </div>
-<a href="work.html" style="padding: 12px 14px">Work</a>
-<a href="about.html" style="padding: 12px 14px">Why Three Vistas</a>
-<a href="insite-today.html" style="padding: 12px 14px">Insights</a>
+<a href="work.html" style="padding: 10px 8px">Work</a>
+<a href="about.html" style="padding: 10px 8px">Why Three Vistas</a>
+<a href="insite-today.html" style="padding: 10px 8px">Insights</a>
 </div>
 <div style="display: flex; gap: 12px; align-items: center">
-<a href="ai-search-visibility.html#audit-request" style="font-size: 15px; font-weight: 500; padding: 12px 16px">Free AI audit</a>
+<a href="ai-search-visibility.html#audit-request" style="font-size: 15px; font-weight: 500; padding: 10px 10px">Free AI audit</a>
 <a href="contact.html" style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 600; padding: 13px 22px; border-radius: 999px; background: #D5F01F; color: #0E0F10"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="12" rx="2" stroke="#0E0F10" stroke-width="1.6"></rect><path d="M1.5 6.5 H14.5 M5 1 V4 M11 1 V4" stroke="#0E0F10" stroke-width="1.6"></path></svg>Book a strategy call</a>
 </div>
 <details class="tv-mnav"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6 H17 M3 10 H17 M3 14 H17" stroke="currentColor" stroke-width="1.8"></path></svg></summary><div class="tv-mnav-panel"><span>SERVICES</span><a href="ai-strategy.html">AI Strategy &amp; Readiness</a><a href="ai-integration.html">AI Integration &amp; Automation</a><a href="ai-marketing.html">AI-Powered Marketing</a><a href="ai-search-visibility.html">AI Search Visibility</a><a href="enterprise-web.html">Enterprise Web</a><span>COMPANY</span><a href="manufacturing.html">Manufacturing</a><a href="law-firms-marketing.html">Law firms</a><a href="multi-location-marketing.html">Multi-location &amp; franchise</a><a href="medical-office-marketing.html">Healthcare &amp; medical groups</a><a href="contractors-marketing.html">Home &amp; commercial services</a><a href="consumer-brands-marketing.html">Consumer brands &amp; commerce</a><a href="work.html">Case studies</a><a href="insite-today.html">Insite Today</a><a href="about.html">Why Three Vistas</a><a href="contact.html">Contact</a><a href="#client-support-login">Client support login</a></div></details>
@@ -633,10 +636,11 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 .tv-root section,.tv-root footer{padding-left:32px !important;padding-right:32px !important}
 .tv-root nav{padding-left:20px !important;padding-right:20px !important}
 .tv-root nav > div:first-of-type,.tv-root nav > div:first-of-type > div{gap:4px !important}
-.tv-root nav > div:first-of-type a,.tv-root nav > div:first-of-type button{padding:8px 10px !important;font-size:13.5px !important}
+.tv-root nav > a:first-child{width:186px !important;flex-shrink:0 !important;transform:scale(0.75);transform-origin:left center}
+.tv-root nav > div:first-of-type a,.tv-root nav > div:first-of-type button{padding:6px 6px !important;font-size:13px !important}
 .tv-root nav > div:last-of-type{gap:8px !important}
-.tv-root nav > div:last-of-type a{padding:8px 10px !important;font-size:13.5px !important}
-.tv-root nav > div:last-of-type button,.tv-root nav > div:last-of-type a[style*="border-radius: 999px"]{padding:10px 16px !important;font-size:13.5px !important}
+.tv-root nav > div:last-of-type a{padding:6px 8px !important;font-size:13px !important}
+.tv-root nav > div:last-of-type button,.tv-root nav > div:last-of-type a[style*="border-radius: 999px"]{padding:9px 14px !important;font-size:13px !important}
 .tv-root [style*="grid-template-columns: minmax"]:not([style*="grid-template-rows"]){grid-template-columns:minmax(0,1fr) !important}
 .tv-root [style*="grid-template-columns: repeat(3"]:not([style*="grid-template-rows"]),.tv-root [style*="grid-template-columns: repeat(4"],.tv-root [style*="grid-template-columns: repeat(5"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
 .tv-root [style*="grid-template-columns: 220px"],.tv-root [style*="grid-template-columns: 260px"]{grid-template-columns:minmax(0,1fr) !important}
@@ -644,6 +648,7 @@ button{font-family:'Instrument Sans',system-ui,sans-serif}
 .tv-root [style*="position: sticky"]{position:static !important}
 }
 @media (max-width:991px){
+.tv-root nav > a:first-child{width:auto !important;transform:none}
 .tv-root nav{height:68px !important;position:relative;padding-left:20px !important;padding-right:20px !important}
 .tv-root nav > div{display:none !important}
 .tv-mnav{display:block;position:static}
@@ -729,7 +734,8 @@ svg[style*="inset: 28px"]{display:none}
 .tv-root [style*="left: 24px; bottom: 24px; z-index: 65"]{left:12px !important;right:12px !important;bottom:78px !important;width:auto !important}
 .tv-root [style*="position: fixed; inset: 0; z-index: 50"]{padding:40px 20px 120px !important}
 }
-@media (max-width:991px){.tv-root footer > div:last-child,.tv-footer-bottom{flex-direction:column !important;align-items:center !important;justify-content:center !important;text-align:center !important;gap:14px !important;width:100% !important}.tv-root footer > div:last-child > span,.tv-footer-bottom > span{display:block;width:100% !important;text-align:center !important}.tv-root footer > div:last-child > div,.tv-footer-bottom > div{width:100% !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:10px 20px !important}}
+@media (max-width:991px){
+.tv-root nav > a:first-child{width:auto !important;transform:none}.tv-root footer > div:last-child,.tv-footer-bottom{flex-direction:column !important;align-items:center !important;justify-content:center !important;text-align:center !important;gap:14px !important;width:100% !important}.tv-root footer > div:last-child > span,.tv-footer-bottom > span{display:block;width:100% !important;text-align:center !important}.tv-root footer > div:last-child > div,.tv-footer-bottom > div{width:100% !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:10px 20px !important}}
 /* tv-mobile:end */
 
 .tv-dd{position:relative}
@@ -756,7 +762,7 @@ svg[style*="inset: 28px"]{display:none}
 <dc-import name="LogoWide" height="{{logoH}}" accent="{{accent}}" animate="{{yes}}" hint-size="248px,44px"></dc-import>
 </a>
 <div style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 500">
-<div class="tv-dd tv-mega"><div style="display: flex; gap: 8px; align-items: center"><a href="index.html#services" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px">Services<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a><a href="index.html#industries" style="display: flex; gap: 8px; align-items: center; padding: 12px 14px">Industries<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a></div>
+<div class="tv-dd tv-mega"><div style="display: flex; gap: 8px; align-items: center"><a href="index.html#services" style="display: flex; gap: 8px; align-items: center; padding: 10px 8px">Services<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a><a href="index.html#industries" style="display: flex; gap: 8px; align-items: center; padding: 10px 8px">Industries<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6"></path></svg></a></div>
 <div class="tv-dd-panel"><div style="background: var(--t16181A, #16181A); border-bottom: 1px solid var(--t2A2C2F, #2A2C2F); padding: 40px 64px 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.1fr); gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: var(--t80868D, #80868D); padding-bottom: 8px">SERVICES</span>
@@ -791,12 +797,12 @@ svg[style*="inset: 28px"]{display:none}
 </div>
 </div></div>
 </div>
-<a href="work.html" style="padding: 12px 14px">Work</a>
-<a href="about.html" style="padding: 12px 14px">Why Three Vistas</a>
-<a href="insite-today.html" style="padding: 12px 14px">Insights</a>
+<a href="work.html" style="padding: 10px 8px">Work</a>
+<a href="about.html" style="padding: 10px 8px">Why Three Vistas</a>
+<a href="insite-today.html" style="padding: 10px 8px">Insights</a>
 </div>
 <div style="display: flex; gap: 12px; align-items: center">
-<a href="ai-search-visibility.html#audit-request" style="font-size: 15px; font-weight: 500; padding: 12px 16px">Free AI audit</a>
+<a href="ai-search-visibility.html#audit-request" style="font-size: 15px; font-weight: 500; padding: 10px 10px">Free AI audit</a>
 <a href="contact.html" style="display: flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 600; padding: 13px 22px; border-radius: 999px; background: {{accent}}; color: #0E0F10"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="12" rx="2" stroke="#0E0F10" stroke-width="1.6"></rect><path d="M1.5 6.5 H14.5 M5 1 V4 M11 1 V4" stroke="#0E0F10" stroke-width="1.6"></path></svg>Book a strategy call</a>
 </div>
 <details class="tv-mnav"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6 H17 M3 10 H17 M3 14 H17" stroke="currentColor" stroke-width="1.8"></path></svg></summary><div class="tv-mnav-panel"><span>SERVICES</span><a href="ai-strategy.html">AI Strategy &amp; Readiness</a><a href="ai-integration.html">AI Integration &amp; Automation</a><a href="ai-marketing.html">AI-Powered Marketing</a><a href="ai-search-visibility.html">AI Search Visibility</a><a href="enterprise-web.html">Enterprise Web</a><span>COMPANY</span><a href="manufacturing.html">Manufacturing</a><a href="law-firms-marketing.html">Law firms</a><a href="multi-location-marketing.html">Multi-location &amp; franchise</a><a href="medical-office-marketing.html">Healthcare &amp; medical groups</a><a href="contractors-marketing.html">Home &amp; commercial services</a><a href="consumer-brands-marketing.html">Consumer brands &amp; commerce</a><a href="work.html">Case studies</a><a href="insite-today.html">Insite Today</a><a href="about.html">Why Three Vistas</a><a href="contact.html">Contact</a><a href="#client-support-login">Client support login</a></div></details>
