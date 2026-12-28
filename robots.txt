@@ -3,19 +3,32 @@ User-agent: *
 Allow: /
 Disallow: /thank-you.html
 Disallow: /404.html
+Content-Signal: search=yes, ai-retrieval=yes, ai-train=yes
 
 # AI search and answer engines are welcome
 User-agent: GPTBot
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 User-agent: PerplexityBot
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 User-agent: ClaudeBot
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 User-agent: Google-Extended
 Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
 
 Sitemap: https://threevistas.com/sitemap.xml

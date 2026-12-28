@@ -1,0 +1,46 @@
+# Three Vistas
+
+> Three Vistas is an AI integration and digital marketing agency headquartered at 1014 Canton St., Roswell, GA 30075 (with an Atlanta office in Buckhead at 3235 Cains Hill Pl NW, Suite B, Atlanta, GA 30305), serving businesses across the United States and Canada.
+
+Key facts (per published site pages):
+- Services: AI Strategy & Readiness, AI Integration & Automation, AI-Powered Marketing, AI Search Visibility (GEO), and Enterprise Web & Digital Experience.
+- Industries served: Manufacturing & building products, multi-location & franchise brands, legal & professional services, healthcare & medical groups, home & commercial services, and consumer brands.
+- Footprint: 15+ years in digital marketing and web; clients across 37 US states and Canadian provinces.
+- Recognition: Website built for Sunbelt Modular won 1st Place, Marketing: Website at the Modular Building Institute (MBI) 2026 Awards of Distinction.
+
+## Services
+- [AI Strategy & Readiness](https://threevistas.com/ai-strategy.html): We assess your data, systems and teams, then hand you a prioritized roadmap tied to revenue, cost and risk — so your AI budget goes to work that actually ships.
+- [AI Integration & Automation](https://threevistas.com/ai-integration.html): We build custom AI agents and automations that connect to your ERP, CRM, inboxes and documents — taking repetitive work off your team’s plate while your people stay in control.
+- [AI-Powered Marketing](https://threevistas.com/ai-marketing.html): We use AI to produce, personalize and optimize your content, campaigns and ads at enterprise scale — and engineer it with AIO and GEO so the major AI platforms cite and recommend you.
+- [AI Search Visibility](https://threevistas.com/ai-search-visibility.html): Your buyers now ask AI platforms who to call, what to buy and which suppliers to trust — often before they ever visit your website. We make sure your company shows up in those answers, accurately and often.
+- [Enterprise Web & Digital Experience](https://threevistas.com/enterprise-web.html): Custom websites on WordPress, Shopify or fully custom code — designed to impress buyers, built to be found by search and AI, and hosted and supported by our team.
+
+## Industries
+- [Manufacturing & Building Products](https://threevistas.com/manufacturing.html): Three Vistas helps manufacturers win buyers who research with AI, compare suppliers online and expect answers instantly — with award-winning websites, AI search visibility and AI that works inside your sales and marketing.
+- [Multi-location & Franchise](https://threevistas.com/multi-location-marketing.html): Customers search “near me,” ask AI which location to choose and compare reviews before they visit. Three Vistas helps multi-location and franchise brands show up locally everywhere they operate, keep every location on brand and route every lead to the right place.
+- [Law Firms](https://threevistas.com/law-firms-marketing.html): Today’s clients ask AI, check Google and compare reviews before they ever reach out. Three Vistas helps law firms show up in those answers, earn trust on the first visit and respond to every inquiry, with websites, local and AI search visibility, and AI-powered intake.
+- [Healthcare & Medical Groups](https://threevistas.com/medical-office-marketing.html): Patients search their symptoms, ask AI for a recommendation and read reviews before they book. Three Vistas helps practices and medical groups show up in those answers, earn trust online and make booking easy, with privacy-first websites, search and AI.
+- [Home & Commercial Services](https://threevistas.com/contractors-marketing.html): When a roof leaks or a system fails, customers search, ask AI and pick from the top few results. Three Vistas helps home and commercial service companies show up first, look trustworthy and respond to every request, with websites, local and AI search visibility, and AI that routes leads fast.
+- [Consumer Brands](https://threevistas.com/consumer-brands-marketing.html): Shoppers now ask AI what to buy, compare products across sites and read reviews before they check out. Three Vistas helps consumer brands and retailers show up in those answers, tell a clear product story and sell more online and in store, with Shopify and WordPress commerce, AI search visibility and AI-powered marketing.
+
+## Selected Case Studies
+- [CATACARB®](https://threevistas.com/case-study-catacarb.html): A long-standing partnership: the first site in the mid-2010s, a complete 2025 redesign with an interactive technology map, and AI-powered marketing that lifted qualified leads.
+- [Sunbelt Modular](https://threevistas.com/case-study-sunbelt-modular.html): A rebuild of a very large site for one of the top modular construction companies in the U.S., with service pages, a deep case study library, a project gallery and local SEO.
+- [Confidential manufacturer](https://threevistas.com/case-study-confidential-manufacturer.html): AI intake built into a redesigned process flow, removing human error and letting a leaner team do more.
+- [Spanable Buildings](https://threevistas.com/case-study-spanable-buildings.html): A new website for Sunbelt Modular’s proprietary building system that explains it from markets and process to real projects, and turns interest into qualified project inquiries.
+- [TOPPAN Interamerica](https://threevistas.com/case-study-toppan-interamerica.html): A product and design website that organizes a deep catalog of papers, films and veneers by product, market and design resource.
+- [All case studies](https://threevistas.com/work.html): Portfolio of Three Vistas client websites, SEO, and AI integration work.
+
+## Company & Locations
+- [About Three Vistas](https://threevistas.com/about.html): Three Vistas started in Roswell, Georgia building websites and search programs for businesses that needed to be found. Today we bring that same practical, results-first approach to AI integration and AI-powered marketing for larger organizations.
+- [Contact](https://threevistas.com/contact.html): Pick a time that works, or tell us about your project and we’ll reply within one business day.
+- [Georgia](https://threevistas.com/georgia.html): From our offices in historic downtown Roswell and in Buckhead, we help Georgia companies get found on Google, in the map pack and in AI answers, with websites built to turn that attention into calls and booked meetings.
+- [North Carolina](https://threevistas.com/north-carolina.html): From our Georgia offices, we help companies in Charlotte and across North Carolina and South Carolina get found on Google, in the map pack and in AI answers, with websites built to turn that attention into calls and booked meetings.
+
+## Optional
+- [Insite Today Blog](https://threevistas.com/insite-today.html): Articles on digital marketing, SEO, local search, and web design.
+- [Insite Today: SEO & Local SEO](https://threevistas.com/insite-today-seo-and-local-seo.html): Guides and articles on organic search and local SEO.
+- [Insite Today: Web Design](https://threevistas.com/insite-today-web-design.html): Guides and articles on website design, speed, and hosting.
+- [Full Plain-Text Documentation](https://threevistas.com/llms-full.txt): Combined plain-text content of Three Vistas core pages.
+- [Privacy Policy](https://threevistas.com/privacy-policy.html): Three Vistas privacy policy.
+- [Disclaimer](https://threevistas.com/disclaimer.html): Three Vistas legal disclaimer.
